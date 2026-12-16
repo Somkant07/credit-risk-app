@@ -1,10 +1,10 @@
-Credit Ledger — Explainable Credit Risk Assessment
-
+Credit Ledger — Explainable Credit Risk Ass
 An end-to-end Machine Learning web application that predicts loan default risk using a calibrated XGBoost pipeline, served through a FastAPI backend with a clean dark-themed web interface.
 
 Live Demo
 
-App URL: (Add your Render deployment URL here after deploying)
+App URL: ((https://credit-ledger-iy89.onrender.com))
+> *Note: Hosted on Render's free tier; initial load may take ~50 seconds to wake up.*
 
 API Docs (Swagger UI): https://<your-render-url>/docs
 
